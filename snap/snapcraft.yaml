@@ -94,6 +94,5 @@ apps:
       - home
       - unity7
       - gsettings
-      - network
       - wayland
       - x11
