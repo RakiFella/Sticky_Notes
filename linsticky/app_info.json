@@ -1,0 +1,21 @@
+{
+    "service_name": "io.linsticky.app",
+    "app_name": "LinSticky",
+    "version": "2.0.3",
+    "author": "Pavel Glukhov",
+    "email": "glukhov.p@gmail.com",
+    "website": "https://github.com/pavel-glukhov/linsticky",
+    "description": "Lightweight and elegant sticky notes for your Linux desktop.",
+    "license": "MIT License",
+    "architecture": "all",
+    "dependencies": [
+        "python3",
+        "python3-gi",
+        "python3-cairo",
+        "gir1.2-gtk-4.0",
+        "gir1.2-adw-1",
+        "gir1.2-gtk-3.0",
+        "gir1.2-ayatanaappindicator3-0.1",
+        "gettext"
+    ]
+}
