@@ -73,7 +73,6 @@ EOL
 # Create DEBIAN/postinst to check PyQt6
 # ----------------------
 cat > "$DEBIAN_DIR/postinst" <<'EOL'
-cat > "$DEBIAN_DIR/postinst" <<'EOL'
 #!/bin/bash
 # Проверка наличия PyGObject (GTK bindings)
 if ! python3 -c "import gi" &>/dev/null; then
